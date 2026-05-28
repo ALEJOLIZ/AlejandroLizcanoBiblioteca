@@ -14,4 +14,5 @@ public class RecursoDigital extends RecursoBase{
                 "url='" + url + '\'' +
                 '}';
     }
+
 }

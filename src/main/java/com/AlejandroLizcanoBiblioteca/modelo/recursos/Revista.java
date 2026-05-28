@@ -8,6 +8,10 @@ public class Revista extends RecursoBase{
         super(codigo, titulo, añoPublicacion, disponibilidad);
         this.numeroEdicion = numeroEdicion;
         this.editorial = editorial;
+        boolean prestable = true;
+        if (anoPublicacion < 1923) {
+            prestable = false;
+        }
     }
 
     @Override
@@ -17,4 +21,5 @@ public class Revista extends RecursoBase{
                 ", editorial='" + editorial + '\'' +
                 '}';
     }
+
 }

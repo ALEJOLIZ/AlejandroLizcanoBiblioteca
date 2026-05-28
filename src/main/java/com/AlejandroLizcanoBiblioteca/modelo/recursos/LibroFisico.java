@@ -8,7 +8,12 @@ public class LibroFisico extends  RecursoBase{
         super(codigo, titulo, añoPublicacion, disponibilidad);
         this.autor = autor;
         this.ISBN = ISBN;
+        boolean prestable = true;
+        if (anoPublicacion < 1923) {
+            prestable = false;
+        }
     }
+
 
     @Override
     public String toString() {
@@ -17,4 +22,6 @@ public class LibroFisico extends  RecursoBase{
                 ", ISBN='" + ISBN + '\'' +
                 '}';
     }
+
+
 }
