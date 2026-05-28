@@ -1,0 +1,1 @@
+Se creo una clase abstracta para los recursos de la biblioteca con sus atributos, a su vez se crea un patron de diseño tipo factory para fabricar los presatamos que hagan los usuarios, y se crearon sus excepcion respectivas
