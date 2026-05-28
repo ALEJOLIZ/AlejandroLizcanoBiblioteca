@@ -8,8 +8,6 @@ public class CrearPrestamo implements FabricaPrestamo {
 
     @Override
     public RecursoBase crearPrestamo(TipoPrestamo tipoPrestamo, Usuario correo, Object... args) throws ObjetoNoPrestableException {
-        switch (tipoPrestamo) {
 
-        }
     }
 }
